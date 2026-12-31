@@ -41,6 +41,19 @@ https://www.genome.gov/genetics-glossary/histone
 Supports the explanation of DNA packaging,
 histone proteins and gene regulation.
 
+
+### Histone H3 Protein Sequence
+
+UniProtKB. Human Histone H3.1.
+Accession: P68431.
+
+https://www.uniprot.org/uniprotkb/P68431
+
+Supports the amino acid sequence used in the
+mutation explorer. Conventional mature histone
+numbering excludes the initial methionine.
+
+
 ### H3 K27M and Histone Methylation
 
 Structural basis of histone H3K27 trimethylation
@@ -52,6 +65,20 @@ https://doi.org/10.1126/science.aac4383
 
 Supports the molecular explanation of H3K27
 trimethylation and the inhibitory effect of H3 K27M.
+
+
+Lewis, P.W. et al. (2013).
+Inhibition of PRC2 activity by a gain-of-function
+H3 mutation found in pediatric glioblastoma.
+
+Science, 340(6134), 857-861.
+
+https://pmc.ncbi.nlm.nih.gov/articles/PMC3951439/
+
+Supports the explanation of H3 K27M, reduced
+H3K27 trimethylation and altered epigenetic
+regulation in DIPG.
+
 
 ### Epigenetics and Gene Regulation
 
@@ -85,6 +112,21 @@ Files used:
 Dataset documentation:
 https://nilearn.github.io/0.11.0/modules/description/fsaverage5.html
 
+
+Supporting scientific reference:
+
+Fischl, B., Sereno, M.I., Tootell, R.B.H.
+and Dale, A.M. (1999).
+High-resolution intersubject averaging and a
+coordinate system for the cortical surface.
+Human Brain Mapping, 8(4), 272-284.
+
+FreeSurfer licensing information:
+https://surfer.nmr.mgh.harvard.edu/fswiki/FreeSurferSoftwareLicense
+
+The FreeSurfer surface files are not redistributed
+as part of DIPG Explorer.
+
 ### MNI ICBM152 Reference MRI Template
 
 The MRI visualisation uses a reference anatomical
@@ -101,6 +143,18 @@ atlases for pediatric studies. NeuroImage, 54(1),
 313-327.
 
 https://doi.org/10.1016/j.neuroimage.2010.07.033
+
+
+Fonov, V.S. et al. (2009).
+Unbiased nonlinear average age-appropriate brain
+templates from birth to adulthood.
+
+NeuroImage, 47, Supplement 1, S102.
+
+https://doi.org/10.1016/S1053-8119(09)70884-5
+
+Original atlas licensing and attribution information:
+https://www.mcgill.ca/bic/software/tools-data-analysis/anatomical-mri/atlases/icbm152-non-linear-2009
 
 ### Data Reuse
 

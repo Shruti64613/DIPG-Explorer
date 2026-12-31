@@ -107,10 +107,73 @@ Python was used to read and process these files before
 displaying the information through interactive visualisations.
 
 
+
 ## Getting Started
 
 DIPG Explorer was developed and tested using Python 3.12
 on Windows through Visual Studio Code.
+
+### Installation
+
+Download or clone the DIPG Explorer repository and open
+the project folder in Visual Studio Code.
+
+Open a PowerShell terminal and create a virtual environment:
+
+```powershell
+python -m venv .venv
+```
+
+Install the required Python packages:
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+```
+
+The required reference anatomical datasets are accessed
+through the installed Nilearn package.
+
+### Running the Project
+
+Run the following command in the terminal:
+
+```powershell
+.\.venv\Scripts\python.exe launch.py
+```
+
+The main navigation menu will appear in the terminal.
+
+### Navigation Menu
+
+1. Explore the human brain
+2. Where does DIPG develop?
+3. Inside our cells
+4. One small change
+5. Why does this change matter?
+6. Our science word library
+7. Exit
+
+Enter the number corresponding to the section you
+would like to explore.
+
+The selected interactive visualisation will open
+in your web browser.
+
+### Reproducibility Testing
+
+On 31 December 2026, the required Python packages
+were successfully installed in a separate virtual
+environment.
+
+The interactive modules were tested using this
+environment to check that the project could run
+independently of its original development environment.
+
+Testing was conducted on Windows using Python 3.12.
+Compatibility with other operating systems has not
+yet been verified.
+
+
 
 ### Running the Project
 
@@ -260,11 +323,45 @@ or recommend treatment for any medical condition.
 The project should not be used as a replacement for
 professional medical advice or clinical research.
 
-### Project Status
 
-This project is an educational prototype. Further
-scientific review, accessibility testing and technical
-development may improve future versions.
+## Licence
+
+The original DIPG Explorer code is released under
+the MIT Licence.
+
+See the [LICENSE](LICENSE) file for further information.
+
+Third-party anatomical datasets remain subject to
+their original licensing and attribution requirements.
+
+Original anatomical datasets and generated anatomical
+HTML visualisations are excluded from the repository.
+
+Further dataset information is available in
+[REFERENCES.md](REFERENCES.md).
+
+
+
+## Project Status
+
+Version 1.0 - Educational prototype
+
+Development period: 21-31 December 2026.
+
+All six interactive modules have been implemented
+and tested locally.
+
+Initial scientific content review, visualisation
+refinement and fresh environment testing have
+been completed.
+
+Further independent scientific review, accessibility
+testing and cross-platform testing may improve
+future versions.
+
+Final dataset reuse checks are pending before
+public release.
+
 
 
 ## References and Acknowledgements
