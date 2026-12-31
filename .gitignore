@@ -1,0 +1,29 @@
+
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Local editor settings
+.vscode/
+
+# Temporary and system files
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Local environment variables
+.env
+
+# Generated visualisations
+brain_prototype.html
+mri_prototype.html
+histone_prototype.html
+mutation_prototype.html
+methylation_prototype.html
+glossary.html
+.test_venv/

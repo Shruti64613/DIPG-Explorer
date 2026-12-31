@@ -1,0 +1,11 @@
+
+# DIPG Explorer - Python package requirements
+
+# Interactive scientific visualisations
+plotly==7.2.0
+
+# Numerical calculations
+numpy==2.5.5
+
+# Reference brain anatomy and MRI data
+nilearn==0.14.1
