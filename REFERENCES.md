@@ -55,6 +55,7 @@ numbering excludes the initial methionine.
 
 
 ### H3 K27M and Histone Methylation
+Jiao, L. and Liu, X. (2015).
 
 Structural basis of histone H3K27 trimethylation
 by an active polycomb repressive complex 2.
@@ -110,7 +111,7 @@ Files used:
 - pial_right.gii.gz
 
 Dataset documentation:
-https://nilearn.github.io/0.11.0/modules/description/fsaverage5.html
+https://nilearn.github.io/stable/modules/description/fsaverage5.html
 
 
 Supporting scientific reference:
